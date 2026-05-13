@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="charcoal">#14110F</color>
+    <color name="charcoal_soft">#1F1A16</color>
+    <color name="temple_stone">#5C5147</color>
+    <color name="warm_grey">#958A7D</color>
+    <color name="sandstone">#C6A66F</color>
+    <color name="sandstone_dark">#8C6B3D</color>
+    <color name="bronze_gold">#D2A64F</color>
+    <color name="aged_bronze">#8B6A33</color>
+    <color name="ivory">#F5EBDD</color>
+    <color name="ivory_muted">#DFD0BA</color>
+    <color name="deep_brown">#2B211B</color>
+    <color name="burnt_umber">#6C3F2E</color>
+    <color name="moss_oxide">#66705A</color>
+    <color name="ruby_muted">#7B3330</color>
+    <color name="transparent_charcoal">#CC14110F</color>
+    <color name="card_surface">#241E19</color>
+    <color name="card_stroke">#4E3D2D</color>
+    <color name="chip_surface">#332820</color>
+</resources>

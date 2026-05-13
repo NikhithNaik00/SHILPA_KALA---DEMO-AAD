@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="@color/card_surface"
+        android:pathData="M8,16 L88,16 L88,80 L8,80 Z" />
+    <path
+        android:fillColor="@color/sandstone"
+        android:pathData="M20,66 L39,44 L52,58 L60,49 L78,66 Z" />
+    <path
+        android:fillColor="@color/bronze_gold"
+        android:pathData="M65,29 A7,7 0,1 0,65 43 A7,7 0,1 0,65 29" />
+</vector>

@@ -1,0 +1,23 @@
+<resources>
+    <style name="Base.Theme.ShilpaKalaShowcase" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/bronze_gold</item>
+        <item name="colorPrimary">@color/bronze_gold</item>
+        <item name="colorPrimaryContainer">@color/sandstone_dark</item>
+        <item name="colorSecondary">@color/sandstone</item>
+        <item name="colorSecondaryContainer">@color/chip_surface</item>
+        <item name="colorSurface">@color/charcoal</item>
+        <item name="colorSurfaceVariant">@color/card_surface</item>
+        <item name="colorOnPrimary">@color/charcoal</item>
+        <item name="colorOnSecondary">@color/charcoal</item>
+        <item name="colorOnSurface">@color/ivory</item>
+        <item name="colorOutline">@color/card_stroke</item>
+        <item name="android:windowBackground">@color/charcoal</item>
+        <item name="android:statusBarColor">@color/charcoal</item>
+        <item name="android:navigationBarColor">@color/charcoal</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowSharedElementEnterTransition">@android:transition/move</item>
+        <item name="android:windowSharedElementExitTransition">@android:transition/move</item>
+    </style>
+</resources>
